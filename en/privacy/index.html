@@ -30,7 +30,7 @@
     </nav>
     <main id="tekst">
       <h1>Privacy policy</h1>
-      <p class="lead">4 December 2026. Controller: Daniel Dyselinck, Belgium. Contact: <a href="mailto:pedalmeteo@gmail.com">pedalmeteo@gmail.com</a>.</p>
+      <p class="lead">6 December 2026. Controller: Daniel Dyselinck, Belgium. Contact: <a href="mailto:pedalmeteo@gmail.com">pedalmeteo@gmail.com</a>.</p>
       <section><h2>This website</h2>
 <p>These pages are plain text. They set no cookie, use no analytics, no advertising and no marketing measurement. A visit does not send a form to PedalMeteo.</p>
 <p>The pages are hosted on GitHub Pages. GitHub may process the connection address in order to show the page. That is hosting, not a measurement by PedalMeteo. GitHub’s privacy statement is at <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">docs.github.com</a>.</p>
@@ -38,11 +38,12 @@
 <section><h2>What stays on the device</h2>
 <p>The app keeps on the device: preferences, favourite places, GPX files, saved routes, the result of a route and a local counter of weather requests.</p>
 <p>A GPX file can describe a ride. The file stays on the device. PedalMeteo does not send the file on.</p>
-<p>There is no PedalMeteo account and no server of our own that keeps a copy. You delete a favourite or a route in the app. You delete the rest by deleting the app.</p>
+<p>A backup of your device can contain your routes and favourite places. Cached weather figures are left out of that backup; the app fetches them again. PedalMeteo does not read that backup.</p>
+<p>There is no PedalMeteo account and no server of our own that keeps a copy. You delete a favourite or a route in the app. You delete the rest by deleting the app. A backup remains until you delete it yourself.</p>
 </section>
 <section><h2>What goes to Apple</h2>
 <p>For the weather, the chosen coordinates and the kind of weather package go to Apple WeatherKit. No name, no account and no GPX file. Apple says the location sent for a forecast is not linked to your identity. Apple’s text is at <a href="https://www.apple.com/legal/privacy/data/en/weather/">apple.com/legal/privacy</a>.</p>
-<p>Once a day the app requests the public file <a href="https://dyske1.github.io/pedalmeteo/brake.json">brake.json</a> on this site. The request has no location, no name and no user number. The file contains only a month and two counters, so the app can limit weather use. It does not turn on a paid plan. GitHub may see the connection address, as it can for any page on this site.</p>
+<p>Once a day the app requests the public file <a href="https://dyske1.github.io/pedalmeteo/brake.json">brake.json</a> on this site. The request has no location, no name and no user number. The file contains a month, two counters, a sequence number, whether the usage is known, and a signature. No location and no name. While the usage is unknown, the app stays on its own caps. It does not turn on a paid plan. GitHub may see the connection address, as it can for any page on this site.</p>
 <p>Searching for a place sends the search text to Apple, without your location. A route map asks Apple for the map of that area.</p>
 <p>A purchase goes through the App Store. Apple processes the payment. PedalMeteo does not receive the card number. On the device, the app can see whether the subscription is active.</p>
 <p>The device location is used only while the app is open, at about one-kilometre accuracy, to calculate the weather and the ride. You turn location off in the iPhone or iPad settings. Searching by place name still works.</p>
