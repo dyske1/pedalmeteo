@@ -1,0 +1,5 @@
+Contact: mailto:pedalmeteo@gmail.com
+Expires: 2027-12-06T23:00:00.000Z
+Preferred-Languages: nl, en
+Canonical: https://dyske1.github.io/pedalmeteo/.well-known/security.txt
+Policy: https://dyske1.github.io/pedalmeteo/support/
